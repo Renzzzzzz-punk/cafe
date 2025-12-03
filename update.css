@@ -1,0 +1,104 @@
+/* === Estilo general cafetería === */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #f7e9dc, #f2d4b7);
+    color: #4b2e05;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* === Contenedor principal === */
+.dashboard {
+    background-color: #fff8f0;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    width: 400px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.dashboard:hover {
+    transform: translateY(-5px);
+}
+
+/* === Título principal === */
+h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #5e3a1d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* === Formulario === */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* === Etiquetas === */
+label {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    color: #4b2e05;
+}
+
+/* === Inputs === */
+input {
+    padding: 10px;
+    border: 2px solid #d1b892;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background-color: #fffaf3;
+    transition: all 0.2s;
+}
+
+input:focus {
+    border-color: #b6864c;
+    box-shadow: 0 0 6px rgba(182, 134, 76, 0.5);
+}
+
+/* === Botón === */
+button {
+    background-color: #b6864c;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #8d5c2f;
+    transform: scale(1.05);
+}
+
+/* === Mensajes === */
+#msg {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* === Responsive === */
+@media (max-width: 480px) {
+    .dashboard {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}

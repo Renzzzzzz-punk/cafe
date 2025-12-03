@@ -1,0 +1,101 @@
+[
+    {
+        "id": 2,
+        "cliente": "Luis Medina",
+        "producto": "Empanada de pollo",
+        "cantidad": 2,
+        "precio_unitario": 3,
+        "total": 6,
+        "estado": "Entregado"
+    },
+    {
+        "id": 3,
+        "cliente": "Marta L\u00f3pez",
+        "producto": "T\u00e9 verde",
+        "cantidad": 1,
+        "precio_unitario": 3.5,
+        "total": 3.5,
+        "estado": "Pendiente"
+    },
+    {
+        "id": 4,
+        "cliente": "Carlos D\u00edaz",
+        "producto": "Sandwich mixto",
+        "cantidad": 1,
+        "precio_unitario": 5,
+        "total": 5,
+        "estado": "Entregado"
+    },
+    {
+        "id": 5,
+        "cliente": "Mar\u00eda Vega",
+        "producto": "Caf\u00e9 cappuccino",
+        "cantidad": 1,
+        "precio_unitario": 6,
+        "total": 6,
+        "estado": "Pendiente"
+    },
+    {
+        "id": 6,
+        "cliente": "Jos\u00e9 Flores",
+        "producto": "Pan con jam\u00f3n",
+        "cantidad": 2,
+        "precio_unitario": 2.5,
+        "total": 5,
+        "estado": "Entregado"
+    },
+    {
+        "id": 7,
+        "cliente": "Luc\u00eda Torres",
+        "producto": "Jugo de naranja",
+        "cantidad": 1,
+        "precio_unitario": 4,
+        "total": 4,
+        "estado": "Pendiente"
+    },
+    {
+        "id": 8,
+        "cliente": "Mario Ramos",
+        "producto": "Galletas de avena",
+        "cantidad": 3,
+        "precio_unitario": 1.5,
+        "total": 4.5,
+        "estado": "Entregado"
+    },
+    {
+        "id": 9,
+        "cliente": "Valeria Silva",
+        "producto": "Caf\u00e9 latte",
+        "cantidad": 1,
+        "precio_unitario": 6.5,
+        "total": 6.5,
+        "estado": "Pendiente"
+    },
+    {
+        "id": 10,
+        "cliente": "Andres Pariona",
+        "producto": "Tostada con aguacate",
+        "cantidad": 1,
+        "precio_unitario": 5.5,
+        "total": 5.5,
+        "estado": "Entregado"
+    },
+    {
+        "cliente": "carlos",
+        "producto": "capuchino",
+        "cantidad": "4",
+        "precio_unitario": 7,
+        "total": 28,
+        "estado": "En espera",
+        "id": "12"
+    },
+    {
+        "cliente": "Nelda",
+        "producto": "Cafe americano",
+        "cantidad": "2",
+        "precio_unitario": "4",
+        "total": "8",
+        "estado": "Entregado",
+        "id": "13"
+    }
+]
